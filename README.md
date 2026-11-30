@@ -1,2 +1,2 @@
-# Maxgoodall61-Moox-proxy-3
-new new proxy
+# Moox-proxy-2
+fixed proxy
